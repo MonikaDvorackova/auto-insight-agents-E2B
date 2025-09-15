@@ -1,0 +1,34 @@
+figure:
+  width: 1200
+  height: 675
+  footer_left: "Source: {{ source }}"
+  footer_right: "@{{ handle }}"
+  watermark_alpha: 0.9
+
+branding:
+  handle: "Monika Dvorackova"
+  source: "Dataset / Your note"
+
+# Brand palette pulled from your page:
+# - Primary blue used on icons/borders in your code: #004CFF
+# - Warm beige tints from your gradients (hero/overlay)
+colors:
+  background: "#FFFFFF"     # keep charts white for readability
+  text: "#0B0F19"           # rich black for text
+  primary: "#004CFF"        # your blue
+  beige_1: "#E9D7CB"        # hero gradient start
+  beige_2: "#D6C2B7"        # hero gradient end
+  beige_3: "#FDF2E9"        # overlay start
+  beige_4: "#F8E9DC"        # overlay end
+
+  # Neutral/supporting tones for multi-series and axes
+  neutral_1: "#1F2937"      # dark slate
+  neutral_2: "#6B7280"      # gray-500-ish
+  neutral_3: "#A3AAB2"      # light gray
+
+# Optional background theme for figures: "white" or "beige"
+chart_background: "white"
+
+post:
+  hashtags: ["AI", "MachineLearning", "AIGovernance", "LLM"]
+  cta: "Want the code & template? Comment or DM and I’ll share the repo."

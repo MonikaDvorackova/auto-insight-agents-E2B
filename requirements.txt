@@ -1,0 +1,4 @@
+pandas
+matplotlib>=3.8
+jinja2
+pyyaml
